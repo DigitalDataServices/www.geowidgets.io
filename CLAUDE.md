@@ -81,6 +81,10 @@ Anything committed to a public repo stays in its history even after deletion. If
 
 - The old site had a helpdesk, user accounts, documentation, and paid downloads. None of these carry over as features; only page content does.
 - Code samples on pages become `<pre><code>` blocks, no syntax-highlighting script.
+- `cdn.geowidgets.io` hosts the Activity Packs that customers load into VertiGIS Studio Workflow. It is separate from this site; DNS changes for `www` and the apex must not touch the `cdn` record.
+- Page URLs keep the old WordPress paths where a page carried over (`/products/geosherpa/`, `/legal/eula/`).
+- Product demo animations are MP4 files in `images/` (`<video autoplay muted loop playsinline>` with a poster JPEG), not GIFs.
+- Purchase buttons go to `/contact/` until the downloads/purchases decision is made.
 
 ## Open decisions
 
